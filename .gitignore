@@ -1,0 +1,11 @@
+```plaintext
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+.env
+venv/
+.ipynb_checkpoints/
+.DS_Store
+node_modules/
+```
